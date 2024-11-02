@@ -3,4 +3,3 @@
 * Update Sea Sparrow
 * Apply Attachment nodes to base of SMARTS
 * Bradley Fire noise
-* Phalanx bulletdefs are missing
