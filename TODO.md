@@ -2,4 +2,5 @@
 * Turn MK29 into a MML with only the Sea Sparrow
 * Update Sea Sparrow
 * Apply Attachment nodes to base of SMARTS
-* Variation of the bradley with TOW launcher(green?)
+* Bradley Fire noise
+* Phalanx bulletdefs are missing
