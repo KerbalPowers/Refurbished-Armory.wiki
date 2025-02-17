@@ -2,6 +2,7 @@
 
 ⬜ Definite | ⬛  Maybe
 
+* ⬛ [PEW] BMP2
 * 🟨 [Malfunc] RIM 162
 * 🟧 [KerbalField] LAD-X
 * 🟧 [KerbalField] AB76
