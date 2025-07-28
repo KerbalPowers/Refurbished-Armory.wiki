@@ -9,3 +9,4 @@
 * 🟫 [SM Missiles] Ramora MLT
 * 🟫 [MNWS] LRASM
 * 🟫 [MNWS] X-51A 
+* ✅ [BD Armory] R7 Flogger
