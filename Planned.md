@@ -52,7 +52,7 @@ AIM-92 Stinger
 * 🟫 STIR
 * 🟫 SMART-S
 * 🟥 Hull Parts | Don't Like Them
-### The Following Are Supplementary
+### The Following Are Supplementary(You install the original mods too)
 ## SM Industries
 * 🟫 [SM Missiles] Ramora MLT
 ## Kerbalfield
