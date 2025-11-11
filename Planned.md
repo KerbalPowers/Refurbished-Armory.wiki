@@ -31,7 +31,7 @@
 * KH-38 AGM
 * 🟥 M31 Artillery Missile | Part Exists in KP Armory
 * MIM-14 Surface-To-Air Missile | 
-* P-800 Oniks Missile
+* 🟥P-800 Oniks Missile | Part Exists in SM Missiles
 * R-27 Missile
 * R-37 Missile
 * 🟥 R-73 Missile | Part Exists in KerbalField
@@ -54,11 +54,12 @@
 * 🟥 Hull Parts | Don't Like Them
 ### The Following Are Supplementary(You install the original mods too)
 ## SM Industries
-* 🟫 [SM Missiles] Ramora MLT
+* 🟫 Ramora MLT
+* ⬜ GOAD
 ## Kerbalfield
 * ✅ 2S25 Sprut Turret
 ## Modern Naval Weapon Systems
-* 🟫 [MNWS] X-51A 
+* 🟫 X-51A 
 ## Wraithforge
 * Bullet Patches
 ## BD Armory
