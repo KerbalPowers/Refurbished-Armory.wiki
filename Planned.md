@@ -9,25 +9,25 @@
 * ✅ T90 Turret
 * ✅ Challenger II Turret
 * 🟧 BMP2 Turret
-* ⬛ BLU-82 Daisy Cutter | 
+* ⬛ BLU-82 Daisy Cutter  
 * ✅ GBU57 MOP
 * 🟨 GBU53 Stormbreaker
 * ⬛ ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish
 * ⬛ AGM-119 Penguin 
-* 🟧 RGM-84 Harpoon
 * ⬛ AGM-84 SLAM-ER
+* 🟧 RGM-84 Harpoon
 * ⬛ AIM-92 Stinger
-* ⬜ BGM-109 C/D Tomahawk Cruise Missiles
 * ⬛ RIM-174
 * ⬛ KH-35 Harpoonski
 * ⬛ KH-38 AGM
+* ⬛ MIM-14 Surface-To-Air Missile 
 * ⬜ R-77 Missile
 * ⬜ 9m96E2 Intercept Missile
-* MIM-14 Surface-To-Air Missile | 
 * 🟥 Phalanx Turret | Part Exists in Malfunc
 * 🟥 9M102 Ataka | Western Bias
 * 🟥 9M311 SRSAM | Western Bias
 * 🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts
+* 🟥 BGM-109 C/D Tomahawk Cruise Missiles | Parts Exist in SM Missiles
 * 🟥 KH-29 Ground Attack Missile | Part Exists in SM Missiles
 * 🟥 KH-31 Anti-Rad Missile | Part Exists in SM Missiles
 * 🟥 M31 Artillery Missile | Part Exists in KP Armory
