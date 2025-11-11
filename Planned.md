@@ -31,14 +31,14 @@
 * KH-38 AGM
 * 🟥 M31 Artillery Missile | Part Exists in KP Armory
 * MIM-14 Surface-To-Air Missile | 
-* 🟥P-800 Oniks Missile | Part Exists in SM Missiles
-* R-27 Missile
+* 🟥 P-800 Oniks Missile | Part Exists in SM Missiles
+* 🟥 R-27 Missile | Part Exists in SM Missiles
 * R-37 Missile
 * 🟥 R-73 Missile | Part Exists in KerbalField
 * ⬜ R-77 Missile
 * 🟥 RIM-116 | Part Exists in Malfunc
 * 🟥 RIM-162 | Part Exists in Malfunc
-* 🟥 RIM-174
+* ⬛ RIM-174
 ## Malfunc Industries
 * ✅ SEARAM & Phalanx Turrets
 * 🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory 
