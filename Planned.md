@@ -9,36 +9,37 @@
 * ✅ T90 Turret
 * ✅ Challenger II Turret
 * 🟧 BMP2 Turret
-* ⬛ BLU-82 Daisy Cutter  
+* ⬛ BLU-82 Daisy Cutter | Wouldn't be difficult
 * ✅ GBU57 MOP
 * 🟨 GBU53 Stormbreaker
+* ⬛ AIM-92 Stinger | Part is man-portable, diameter is too small to apply to generic launchers
 * ⬛ ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish
 * ⬛ AGM-119 Penguin 
-* ⬛ AGM-84 SLAM-ER
+* ⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon
 * 🟧 RGM-84 Harpoon
-* ⬛ AIM-92 Stinger
 * ⬛ RIM-174
-* ⬛ KH-35 Harpoonski
-* ⬛ KH-38 AGM
-* ⬛ MIM-14 Surface-To-Air Missile 
-* ⬜ R-77 Missile
-* ⬜ 9m96E2 Intercept Missile
+* ⬜ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
+* ⬜ 9m96E2 Intercept Missile | Visual Match for R7 Flogger
 * 🟥 Phalanx Turret | Part Exists in Malfunc
-* 🟥 9M102 Ataka | Western Bias
-* 🟥 9M311 SRSAM | Western Bias
-* 🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts
+* 🟥 RIM-116 | Part Exists in Malfunc
+* 🟥 RIM-162 | Part Exists in Malfunc
 * 🟥 BGM-109 C/D Tomahawk Cruise Missiles | Parts Exist in SM Missiles
 * 🟥 KH-29 Ground Attack Missile | Part Exists in SM Missiles
 * 🟥 KH-31 Anti-Rad Missile | Part Exists in SM Missiles
-* 🟥 M31 Artillery Missile | Part Exists in KP Armory
 * 🟥 P-800 Oniks Missile | Part Exists in SM Missiles
 * 🟥 R-27 Missile | Part Exists in SM Missiles
 * 🟥 R-37 Missile | Part Exists in SM Missiles
+* 🟥 R-60 Missile | Part Exists in SM Missiles
 * 🟥 R-73 Missile | Part Exists in SM Missiles
 * 🟥 AIM-26 Falcon | Part Exists in BD
 * 🟥 AIM-54 Phoenix | Part Exists in BD Extended
-* 🟥 RIM-116 | Part Exists in Malfunc
-* 🟥 RIM-162 | Part Exists in Malfunc
+* 🟥 KH-35 Harpoonski | Part Exists in BD Extended
+* 🟥 M31 Artillery Missile | Part Exists in KP Armory
+* 🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts
+* 🟥 9M102 Ataka | Western Bias
+* 🟥 9M311 SRSAM | Western Bias
+* 🟥 KH-38 AGM | Western Bias
+* 🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part
 ## Malfunc Industries
 * ✅ SEARAM & Phalanx Turrets
 * ✅ RIM 116
