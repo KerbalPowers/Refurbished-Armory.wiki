@@ -10,19 +10,19 @@
 * ✅ Challenger II Turret
 * 🟧 BMP2 Turret
 * 🟥 Phalanx Turret | Part Exists in Malfunc
-* 🟥 BLU-82 Daisy Cutter | 
+* ⬛ BLU-82 Daisy Cutter | 
 * ✅ GBU57 MOP
 * 🟨 GBU53 Stormbreaker
 * 🟥 9M102 Ataka | Western Bias
 * 🟥 9M311 SRSAM | Western Bias
 * 🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts
-* ⬜ 9m96E2 Intercept Missile | A nice stylematch for the R7 Flogger 
+* ⬜ 9m96E2 Intercept Missile
 * ⬛ ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish
 * ⬛ AGM-119 Penguin 
 * 🟥 AIM-54 Phoenix | Part Exists in BD Extended
 * 🟧 RGM-84 Harpoon
 * ⬛ AGM-84 SLAM-ER
-AIM-92 Stinger
+* AIM-92 Stinger
 * 🟥 AIM-26 Falcon | Part Exists in BD
 * ⬜ BGM-109 C/D Tomahawk Cruise Missiles
 * KH-29 Ground Attack Missile
@@ -35,7 +35,7 @@ AIM-92 Stinger
 * R-27 Missile
 * R-37 Missile
 * 🟥 R-73 Missile | Part Exists in KerbalField
-* R-77 Missile
+* ⬜ R-77 Missile
 * 🟥 RIM-116 | Part Exists in Malfunc
 * 🟥 RIM-162 | Part Exists in Malfunc
 * 🟥 RIM-174
