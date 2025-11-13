@@ -12,7 +12,7 @@
 * ⬛ BLU-82 Daisy Cutter | Wouldn't be difficult
 * ✅ GBU57 MOP
 * 🟨 GBU53 Stormbreaker
-* ⬜ GBU43 MOAB
+* ⬛ GBU43 MOAB
 * ⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon
 * 🟧 RGM-84 Harpoon
 * ⬜ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
@@ -58,7 +58,7 @@
 ## Kerbalfield
 * ✅ 2S25 Sprut Turret
 ## Modern Naval Weapon Systems
-* 🟫 X-51A 
+* ✅ X-51A 
 ## Wraithforge
 * Bullet Patches
 ## BD Armory
