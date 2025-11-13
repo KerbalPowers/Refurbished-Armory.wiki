@@ -12,11 +12,9 @@
 * ⬛ BLU-82 Daisy Cutter | Wouldn't be difficult
 * ✅ GBU57 MOP
 * 🟨 GBU53 Stormbreaker
-* ⬛ AIM-92 Stinger | Part is man-portable, diameter is too small to apply to generic launchers
-* ⬛ ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish
+* ⬜ GBU43 MOAB
 * ⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon
 * 🟧 RGM-84 Harpoon
-* ⬛ RIM-174
 * ⬜ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
 * ⬜ 9m96E2 Intercept Missile | Visual Match for R7 Flogger
 * 🟥 Phalanx Turret | Part Exists in Malfunc
@@ -34,11 +32,14 @@
 * 🟥 AIM-54 Phoenix | Part Exists in BD Extended
 * 🟥 KH-35 Harpoonski | Part Exists in BD Extended
 * 🟥 M31 Artillery Missile | Part Exists in KP Armory
+* 🟥 RIM-174 | Remodel Exists in KP Armory
 * 🟥 AGM-119 Penguin | Part Exists in Fox Defence Contracts
 * 🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts
 * 🟥 9M102 Ataka | Western Bias
 * 🟥 9M311 SRSAM | Western Bias
 * 🟥 KH-38 AGM | Western Bias
+* 🟥 AIM-92 Stinger | Part is man-portable, diameter is too small to apply to generic launchers
+* 🟥 ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish
 * 🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part
 ## Malfunc Industries
 * ✅ SEARAM & Phalanx Turrets
@@ -51,12 +52,9 @@
 * 🟫 SMART-S
 * 🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory 
 * 🟥 VLS Cells | Procedural Parts Exist in BD Extended
-* 🟥 RIM-66 | Part Exists in BD Extended
+* 🟥 RIM-66 | Remodel Exists in KP Armory
 * 🟥 Hull Parts | Don't Like Them
 ### The Following Are Supplementary(You install the original mods too)
-## SM Industries
-* 🟫 Ramora MLT
-* ⬜ GOAD
 ## Kerbalfield
 * ✅ 2S25 Sprut Turret
 ## Modern Naval Weapon Systems
