@@ -32,7 +32,7 @@
 * 🟥 AIM-54 Phoenix | Part Exists in BD Extended
 * 🟥 KH-35 Harpoonski | Part Exists in BD Extended
 * 🟥 M31 Artillery Missile | Part Exists in KP Armory
-* 🟥 RIM-174 | Remodel Exists in KP Armory
+* 🟥 RIM-174 | Remodel in KP Armory
 * 🟥 AGM-119 Penguin | Part Exists in Fox Defence Contracts
 * 🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts
 * 🟥 9M102 Ataka | Western Bias
@@ -52,7 +52,7 @@
 * 🟫 SMART-S
 * 🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory 
 * 🟥 VLS Cells | Procedural Parts Exist in BD Extended
-* 🟥 RIM-66 | Remodel Exists in KP Armory
+* 🟥 RIM-66 | Remodel in KP Armory
 * 🟥 Hull Parts | Don't Like Them
 ### The Following Are Supplementary(You install the original mods too)
 ## Kerbalfield
