@@ -9,13 +9,13 @@
 * ✅ T90 Turret
 * ✅ Challenger II Turret
 * 🟧 BMP2 Turret
-* ⬛ BLU-82 Daisy Cutter | Wouldn't be difficult
+* 🟧 BLU-82 Daisy Cutter | Wouldn't be difficult
 * ✅ GBU57 MOP
 * 🟨 GBU53 Stormbreaker
-* ⬛ GBU43 MOAB
+* 🟧 GBU43 MOAB
 * ⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon
 * 🟧 RGM-84 Harpoon
-* ⬜ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
+* 🟨 R-77 Missile | Part Exists in SM Missiles but gridfins are cool
 * ⬜ 9m96E2 Intercept Missile | Visual Match for R7 Flogger
 * 🟥 Phalanx Turret | Part Exists in Malfunc
 * 🟥 RIM-116 | Part Exists in Malfunc
