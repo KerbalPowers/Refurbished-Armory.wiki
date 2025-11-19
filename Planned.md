@@ -9,7 +9,7 @@
 * ✅ T90 Turret
 * ✅ Challenger II Turret
 * 🟧 BMP2 Turret
-* 🟧 BLU-82 Daisy Cutter | Wouldn't be difficult
+* ✅ BLU-82 Daisy Cutter
 * ✅ GBU57 MOP
 * 🟨 GBU53 Stormbreaker
 * 🟧 GBU43 MOAB
