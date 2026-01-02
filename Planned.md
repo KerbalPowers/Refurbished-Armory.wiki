@@ -11,10 +11,10 @@
 * 🟧 BMP2 Turret
 * ✅ BLU-82 Daisy Cutter
 * ✅ GBU57 MOP
-* 🟨 GBU53 Stormbreaker
-* 🟧 GBU43 MOAB
+* 🟧 GBU53 Stormbreaker
+* 🟨 GBU43 MOAB
 * ⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon
-* 🟧 RGM-84 Harpoon
+* 🟥 RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
 * ✅ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
 * ✅ 9m96E2 Intercept Missile | Visual Match for R-3R Flogger
 * 🟥 Phalanx Turret | Part Exists in Malfunc
