@@ -4,16 +4,16 @@
 
 ## Prometheum Experimental Weaponry
 * ⬜ Mk 19 Grenade Launcher
+* 🟧 BMP2 Turret
 * ✅ M2 Bradley Turret
 * ✅ Eland 90 Turret
 * ✅ T90 Turret
 * ✅ Challenger II Turret
-* 🟧 BMP2 Turret
 * ✅ BLU-82 Daisy Cutter
 * ✅ GBU57 MOP
-* 🟧 GBU53 Stormbreaker
+* 🟨 GBU53 Stormbreaker
 * 🟨 GBU43 MOAB
-* 🟥 AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon
+* 🟥 AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
 * 🟥 RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
 * ✅ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
 * ✅ 9m96E2 Intercept Missile | Visual Match for R-3R Flogger
@@ -44,7 +44,10 @@
 ## Malfunc Industries
 * ✅ SEARAM & Phalanx Turrets
 * ✅ RIM 116
-* 🟨 RIM 162 ESSM
+* 🟨 RIM 162 ESSM | Combo
+* 🟨 RIM 66       | Combo
+* 🟨 RIM 174      | Combo
+* 🟨 AIM 174      | Combo
 * 🟫 RAM Launcher | Upgrade to Multi-Missile Launcher
 * 🟫 MK29 Launcher | Upgrade to Multi-Missile Launcher 🟥 | Made redundant by robotics aimed turrets
 * 🟫 APAR
