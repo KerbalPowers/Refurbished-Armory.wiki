@@ -13,10 +13,10 @@
 * ✅ GBU57 MOP
 * 🟨 GBU53 Stormbreaker
 * 🟨 GBU43 MOAB
-* 🟥 AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
-* 🟥 RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
 * ✅ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
 * ✅ 9m96E2 Intercept Missile | Visual Match for R-3R Flogger
+* ⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
+* ⬛ RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
 * 🟥 Phalanx Turret | Part Exists in Malfunc
 * 🟥 RIM-116 | Part Exists in Malfunc
 * 🟥 RIM-162 | Part Exists in Malfunc
@@ -44,10 +44,10 @@
 ## Malfunc Industries
 * ✅ SEARAM & Phalanx Turrets
 * ✅ RIM 116
-* 🟨 RIM 162 ESSM | Combo
-* 🟨 RIM 66       | Combo
-* 🟨 RIM 174      | Combo
-* 🟨 AIM 174      | Combo
+* 🟧 RIM 162 ESSM | Combo
+* 🟧 RIM 66       | Combo
+* 🟧 RIM 174      | Combo
+* 🟧 AIM 174      | Combo
 * 🟫 RAM Launcher | Upgrade to Multi-Missile Launcher
 * 🟫 MK29 Launcher | Upgrade to Multi-Missile Launcher 🟥 | Made redundant by robotics aimed turrets
 * 🟫 APAR
