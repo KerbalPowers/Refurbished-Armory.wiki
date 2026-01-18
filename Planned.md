@@ -4,7 +4,7 @@
 
 ## Prometheum Experimental Weaponry
 * ⬜ Mk 19 Grenade Launcher
-* 🟧 BMP2 Turret
+* 🟨 BMP2 Turret
 * ✅ M2 Bradley Turret
 * ✅ Eland 90 Turret
 * ✅ T90 Turret
