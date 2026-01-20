@@ -3,7 +3,7 @@
 🟥 Not Included | ⬜ Definite | ⬛  Maybe
 
 ## Prometheum Experimental Weaponry
-* 🟨 Mk 19 Grenade Launcher
+* 🟧 Mk 19 Grenade Launcher
 * ✅ BMP2 Turret
 * ✅ M2 Bradley Turret
 * ✅ Eland 90 Turret
