@@ -67,4 +67,4 @@
 ## BD Armory
 * ✅ Single Reactive Armor Block
 * ✅ Small Smoke Dispenser
-* ✅ R7 Flogger | Now Standalone Since BD Extended missile overhaul
+* ✅ R7 Flogger
