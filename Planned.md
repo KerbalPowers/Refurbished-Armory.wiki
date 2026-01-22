@@ -55,7 +55,6 @@
 * 🟫 SMART-S
 * 🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory 
 * 🟥 VLS Cells | Procedural Parts Exist in BD Extended
-* 🟥 RIM-66 | Remodel in KP Armory
 * 🟥 Hull Parts | Don't Like Them
 ### The Following Are Supplementary(You install the original mods too)
 ## Kerbalfield
