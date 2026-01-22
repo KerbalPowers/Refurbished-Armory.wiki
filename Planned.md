@@ -32,7 +32,7 @@
 * 🟥 AIM-54 Phoenix | Part Exists in BD Extended
 * 🟥 KH-35 Harpoonski | Part Exists in BD Extended
 * 🟥 M31 Artillery Missile | Part Exists in KP Armory
-* 🟥 RIM-174 | Remodel in KP Armory
+* 🟥 RIM-174 | Remodel in Malfunc 
 * 🟥 AGM-119 Penguin | Part Exists in Fox Defence Contracts
 * 🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts
 * 🟥 9M102 Ataka | Western Bias
