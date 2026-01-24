@@ -2,21 +2,24 @@
 
 🟥 Not Included | ⬜ Definite | ⬛  Maybe
 
+◀️ Remodel | ▶️ Retexture | ↔️ Remake
+
 ## Prometheum Experimental Weaponry
-* 🟧 Mk 19 Grenade Launcher
-* ✅ BMP2 Turret
-* ✅ M2 Bradley Turret
-* ✅ Eland 90 Turret
-* ✅ T90 Turret
-* ✅ Challenger II Turret
-* ✅ BLU-82 Daisy Cutter
-* ✅ GBU57 MOP
-* ✅ GBU53 Stormbreaker
-* 🟨 GBU43 MOAB
-* ✅ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
-* ✅ 9m96E2 Intercept Missile | Visual Match for R-3R Flogger
-* ⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
-* ⬛ RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
+* ↔️🟧 Mk 19 Grenade Launcher
+* ↔️✅ BMP2 Turret
+* ↔️✅ M2 Bradley Turret
+* ▶️✅ Eland 90 Turret
+* ↔️✅ T90 Turret
+* ▶️✅ Challenger II Turret
+* ↔️✅ BLU-82 Daisy Cutter
+* ↔️✅ GBU57 MOP
+* ↔️✅ GBU53 Stormbreaker
+* ↔️🟨 GBU43 MOAB
+* ↔️✅ R7 Flogger
+* ↔️✅ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
+* ↔️✅ 9m96E2 Intercept Missile | Visual Match for R-3R Flogger
+* ↔️⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
+* ↔️⬛ RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
 * 🟥 Phalanx Turret | Part Exists in Malfunc
 * 🟥 RIM-116 | Part Exists in Malfunc
 * 🟥 RIM-162 | Part Exists in Malfunc
@@ -42,8 +45,8 @@
 * 🟥 ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish
 * 🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part
 ## Malfunc Industries
-* ✅ SEARAM & Phalanx Turrets
-* ✅ RIM 116
+* ▶️✅ SEARAM & Phalanx Turrets
+* ↔️✅ RIM 116
 * 🟧 RIM 162 ESSM | Combo
 * 🟧 RIM 66       | Combo
 * 🟧 RIM 174      | Combo
@@ -58,12 +61,25 @@
 * 🟥 Hull Parts | Don't Like Them
 ### The Following Are Supplementary(You install the original mods too)
 ## Kerbalfield
-* ✅ 2S25 Sprut Turret
+* ↔️✅ 2S25 Sprut Turret
+* ▶️✅ T14 Armata Turret
+* ◀️✅ AGM-158C
+* ▶️✅ ASMP
 ## Modern Naval Weapon Systems
-* ✅ X-51A 
+* ↔️✅ X-51A
 ## Wraithforge
 * Bullet Patches
 ## BD Armory
 * ✅ Single Reactive Armor Block
 * ✅ Small Smoke Dispenser
-* ✅ R7 Flogger
+* ↔️✅ HARM
+* ↔️✅ AIM120
+* ↔️✅ AIM-54
+* ↔️⬛ AIM-9
+* ▶️⬛ PAC-3
+* ↔️✅ AGM-114(Slapchop)
+* ↔️🟨 AGM-65/66(AASM Hammer)/67
+* ↔️⬛ AGM-86C
+* ▶️⬜ Abrams
+* ↔️⬛ Oerlikon
+* ↔️⬛ Sonar Pod
