@@ -20,30 +20,31 @@
 * ↔️✅ 9m96E2 Intercept Missile | Visual Match for R-3R Flogger
 * ↔️⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
 * ↔️⬛ RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
-* 🟥 Phalanx Turret | Part Exists in Malfunc
-* 🟥 RIM-116 | Part Exists in Malfunc
-* 🟥 RIM-162 | Part Exists in Malfunc
-* 🟥 BGM-109 C/D Tomahawk Cruise Missiles | Parts Exist in SM Missiles
-* 🟥 KH-29 Ground Attack Missile | Part Exists in SM Missiles
-* 🟥 KH-31 Anti-Rad Missile | Part Exists in SM Missiles
-* 🟥 P-800 Oniks Missile | Part Exists in SM Missiles
-* 🟥 R-27 Missile | Part Exists in SM Missiles
-* 🟥 R-37 Missile | Part Exists in SM Missiles
-* 🟥 R-60 Missile | Part Exists in SM Missiles
-* 🟥 R-73 Missile | Part Exists in SM Missiles
-* 🟥 AIM-26 Falcon | Part Exists in BD
-* 🟥 AIM-54 Phoenix | Part Exists in BD Extended
-* 🟥 KH-35 Harpoonski | Part Exists in BD Extended
-* 🟥 M31 Artillery Missile | Part Exists in KP Armory
-* 🟥 RIM-174 | Remodel in Malfunc 
-* 🟥 AGM-119 Penguin | Part Exists in Fox Defence Contracts
-* 🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts
-* 🟥 9M102 Ataka | Western Bias
-* 🟥 9M311 SRSAM | Western Bias
-* 🟥 KH-38 AGM | Western Bias
-* 🟥 AIM-92 Stinger | Part is man-portable, diameter is too small to apply to generic launchers
-* 🟥 ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish
-* 🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part
+
+`🟥 Phalanx Turret | Part Exists in Malfunc`
+`🟥 RIM-116 | Part Exists in Malfunc`
+`🟥 RIM-162 | Part Exists in Malfunc`
+`🟥 BGM-109 C/D Tomahawk Cruise Missiles | Parts Exist in SM Missiles`
+`🟥 KH-29 Ground Attack Missile | Part Exists in SM Missiles`
+`🟥 KH-31 Anti-Rad Missile | Part Exists in SM Missiles`
+`🟥 P-800 Oniks Missile | Part Exists in SM Missiles`
+`🟥 R-27 Missile | Part Exists in SM Missiles`
+`🟥 R-37 Missile | Part Exists in SM Missiles`
+`🟥 R-60 Missile | Part Exists in SM Missiles`
+`🟥 R-73 Missile | Part Exists in SM Missiles`
+`🟥 AIM-26 Falcon | Part Exists in BD`
+`🟥 AIM-54 Phoenix | Part Exists in BD Extended`
+`🟥 KH-35 Harpoonski | Part Exists in BD Extended`
+`🟥 M31 Artillery Missile | Part Exists in KP Armory`
+`🟥 RIM-174 | Remodel in Malfunc `
+`🟥 AGM-119 Penguin | Part Exists in Fox Defence Contracts`
+`🟥 9M55K5 Artillery Missile | Western Bias / Existing Rocket Artillery Parts`
+`🟥 9M102 Ataka | Western Bias`
+`🟥 9M311 SRSAM | Western Bias`
+`🟥 KH-38 AGM | Western Bias`
+`🟥 AIM-92 Stinger | Part is man-portable, diameter is too small to apply to generic launchers`
+`🟥 ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish`
+`🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part`
 ## Malfunc Industries
 * ▶️✅ SEARAM & Phalanx Turrets
 * ↔️✅ RIM 116
@@ -52,13 +53,14 @@
 * ↔️🟧 RIM 174      | Combo
 * ↔️🟧 AIM 174      | Combo
 * 🟫 RAM Launcher | Upgrade to Multi-Missile Launcher
-* 🟫 MK29 Launcher | Upgrade to Multi-Missile Launcher 🟥 | Made redundant by robotics aimed turrets
 * 🟫 APAR
 * 🟫 STIR
 * 🟫 SMART-S
-* 🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory 
-* 🟥 VLS Cells | Procedural Parts Exist in BD Extended
-* 🟥 Hull Parts | Don't Like Them
+
+`🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory`
+`🟥 MK29 Launcher | Made redundant by robotics aimed turrets`
+`🟥 VLS Cells | Procedural Parts Exist in BD Extended`
+`🟥 Hull Parts | Don't Like Them`
 ### The Following Are Supplementary(You install the original mods too)
 ## Kerbalfield
 * ↔️✅ 2S25 Sprut Turret
