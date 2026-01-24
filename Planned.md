@@ -64,8 +64,7 @@
 ### The Following Are Supplementary(You install the original mods too)
 ## Kerbalfield
 * ↔️✅ 2S25 Sprut Turret
-* ▶️⬛ T14 Armata Turret
-* ◀️⬛ AGM-158C
+* ▶️⬛ AGM-158C
 * ▶️⬛ ASMP
 ## Modern Naval Weapon Systems
 * ↔️✅ X-51A
