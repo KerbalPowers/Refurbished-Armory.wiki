@@ -47,10 +47,10 @@
 ## Malfunc Industries
 * ▶️✅ SEARAM & Phalanx Turrets
 * ↔️✅ RIM 116
-* 🟧 RIM 162 ESSM | Combo
-* 🟧 RIM 66       | Combo
-* 🟧 RIM 174      | Combo
-* 🟧 AIM 174      | Combo
+* ↔️🟧 RIM 162 ESSM | Combo
+* ↔️🟧 RIM 66       | Combo
+* ↔️🟧 RIM 174      | Combo
+* ↔️🟧 AIM 174      | Combo
 * 🟫 RAM Launcher | Upgrade to Multi-Missile Launcher
 * 🟫 MK29 Launcher | Upgrade to Multi-Missile Launcher 🟥 | Made redundant by robotics aimed turrets
 * 🟫 APAR
