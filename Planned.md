@@ -85,6 +85,6 @@
 * ↔️🟨 AGM-65H (AASM Hammer) | Combo
 * ↔️🟨 AGM-65XR | Combo
 * ↔️⬛ AGM-86C
-* ▶️⬜ Abrams
+* ▶️✅ Abrams
 * ↔️⬛ Oerlikon
 * ↔️⬛ Sonar Pod
