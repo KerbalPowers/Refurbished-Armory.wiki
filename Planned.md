@@ -64,7 +64,7 @@
 ### The Following Are Supplementary(You install the original mods too)
 ## Kerbalfield
 * ↔️✅ 2S25 Sprut Turret
-* ↔️🟨 AB76 Gun
+* ↔️✅ AB76 Gun
 * ↔️🟧 CB90 Launcher
 * ▶️⬛ AGM-158C
 * ▶️⬛ ASMP
