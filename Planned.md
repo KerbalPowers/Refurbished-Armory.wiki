@@ -81,9 +81,9 @@
 * ↔️⬛ AIM-9
 * ▶️⬜ PAC-3
 * ↔️✅ AGM-114(Slapchop)
-* ↔️🟨 AGM-65 | Combo
-* ↔️🟨 AGM-65H (AASM Hammer) | Combo
-* ↔️🟨 AGM-65XR | Combo
+* ↔️✅ AGM-65 | Combo
+* ↔️✅ AGM-65H (AASM Hammer) | Combo
+* ↔️✅ AGM-65ER | Combo
 * ↔️⬛ AGM-86C
 * ▶️✅ Abrams
 * ↔️⬛ Oerlikon
