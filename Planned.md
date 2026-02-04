@@ -32,7 +32,7 @@
 `🟥 R-37 Missile | Part Exists in SM Missiles`
 `🟥 R-60 Missile | Part Exists in SM Missiles`
 `🟥 R-73 Missile | Part Exists in SM Missiles`
-`🟥 AIM-26 Falcon | Part Exists in BD`
+`🟥 AIM-26 Falcon | Part Exists in BD Extended`
 `🟥 AIM-54 Phoenix | Part Exists in BD Extended`
 `🟥 KH-35 Harpoonski | Part Exists in BD Extended`
 `🟥 M31 Artillery Missile | Part Exists in KP Armory`
@@ -44,7 +44,7 @@
 `🟥 KH-38 AGM | Western Bias`
 `🟥 AIM-92 Stinger | Part is man-portable, diameter is too small to apply to generic launchers`
 `🟥 ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish`
-`🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part`
+`🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part that can be replicated with modular missiles`
 ## Malfunc Industries
 * ▶️✅ SEARAM & Phalanx Turrets
 * ↔️✅ RIM 116
