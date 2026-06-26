@@ -19,7 +19,7 @@
 * ↔️✅ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
 * ↔️✅ 9m96E2 Intercept Missile | Visual Match for R-3R Flogger
 * ↔️⬛ AGM-84 SLAM-ER | What a funky looking guy, shared geometry with Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
-* ↔️⬛ RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
+* ↔️🟧 RGM-84 Harpoon | BD Extended Squall(Possible Remesh as Harpoon)
 
 `🟥 Phalanx Turret | Part Exists in Malfunc`
 `🟥 RIM-116 | Part Exists in Malfunc`
@@ -66,8 +66,8 @@
 * ↔️✅ 2S25 Sprut Turret
 * ↔️✅ AB76 Gun
 * ↔️🟧 CB90 Launcher
-* ▶️⬛ AGM-158C
-* ▶️⬛ ASMP
+* ▶️🟨 AGM-158C Retexture
+* ▶️⬛ ASMP Retexture
 ## Modern Naval Weapon Systems
 * ↔️✅ X-51A
 ## Wraithforge
@@ -84,8 +84,8 @@
 * ↔️✅ AGM-65 | Combo
 * ↔️✅ AGM-65H (AASM Hammer) | Combo
 * ↔️✅ AGM-65ER | Combo
-* ↔️⬛ Myrmidion | AIM-7M Sparrow
+* ↔️🟧 Myrmidion | AIM-7M Sparrow
 * ↔️⬛ AGM-86C
 * ▶️✅ Abrams
-* ↔️⬛ Oerlikon
+* ↔️🟧 Oerlikon
 * ↔️⬛ Sonar Pod
