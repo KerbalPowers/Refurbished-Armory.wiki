@@ -52,13 +52,13 @@
 * ↔️🟧 RIM 66       | Combo
 * ↔️🟧 RIM 174      | Combo
 * ↔️🟧 AIM 174      | Combo
+* 🟫 MK29 Launcher | Upgrade to Multi-Missile Launcher
 * 🟫 RAM Launcher | Upgrade to Multi-Missile Launcher
 * 🟫 APAR
 * 🟫 STIR
 * 🟫 SMART-S
 
 `🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory`
-`🟥 MK29 Launcher | Made redundant by robotics aimed turrets`
 `🟥 VLS Cells | Procedural Parts Exist in BD Extended`
 `🟥 Hull Parts | Don't Like Them`
 ### The Following Are Supplementary(You install the original mods too)
