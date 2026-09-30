@@ -10,6 +10,7 @@
 * ↔️✅ M2 Bradley Turret
 * ▶️✅ Eland 90 Turret
 * ↔️✅ T90 Turret
+* ▶️🟨 Volnorez EW
 * ▶️✅ Challenger II Turret
 * ↔️✅ BLU-82 Daisy Cutter
 * ↔️✅ GBU57 MOP
@@ -45,6 +46,7 @@
 `🟥 AIM-92 Stinger | Part is man-portable, diameter is too small to apply to generic launchers`
 `🟥 ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish`
 `🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part that can be replicated with modular missiles`
+
 ## Malfunc Industries
 * ▶️✅ SEARAM & Phalanx Turrets
 * ↔️✅ RIM 116
@@ -56,12 +58,13 @@
 * 🟫 RAM Launcher | Upgrade to Multi-Missile Launcher
 * 🟨 ~~APAR~~ AN/SPY-1F 
 * 🟨 AN/SPY-1
-* 🟨 STIR
+* 🟧 STIR 1.8
 * 🟨 SMART-S
 
 `🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory`
 `🟥 VLS Cells | Procedural Parts Exist in BD Extended`
 `🟥 Hull Parts | Don't Like Them`
+
 ### The Following Are Supplementary(You install the original mods too)
 ## Kerbalfield
 * ↔️✅ 2S25 Sprut Turret
@@ -69,10 +72,13 @@
 * ↔️🟧 CB90 Launcher
 * ▶️🟨 AGM-158C Retexture
 * ▶️⬛ ASMP Retexture
+
 ## Modern Naval Weapon Systems
 * ↔️✅ X-51A
+
 ## Wraithforge
 * Bullet Patches
+
 ## BD Armory
 * ✅ Single Reactive Armor Block
 * ✅ Small Smoke Dispenser
