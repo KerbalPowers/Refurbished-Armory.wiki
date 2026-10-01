@@ -10,7 +10,7 @@
 * ↔️✅ M2 Bradley Turret
 * ▶️✅ Eland 90 Turret
 * ↔️✅ T90 Turret
-* ▶️🟨 Volnorez EW
+* ✅ Volnorez EW
 * ▶️✅ Challenger II Turret
 * ↔️✅ BLU-82 Daisy Cutter
 * ↔️✅ GBU57 MOP
