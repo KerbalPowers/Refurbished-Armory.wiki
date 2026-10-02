@@ -58,7 +58,7 @@
 * 🟫 RAM Launcher | Upgrade to Multi-Missile Launcher
 * 🟨 ~~APAR~~ AN/SPY-1F 
 * 🟨 AN/SPY-1
-* 🟧 AN/SPN-46
+* 🟧 ~~STIR~~ AN/SPN-46
 * 🟨 SMART-S
 
 `🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory`
