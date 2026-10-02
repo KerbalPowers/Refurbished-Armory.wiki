@@ -36,6 +36,7 @@
 `🟥 AIM-26 Falcon | Part Exists in BD Extended`
 `🟥 AIM-54 Phoenix | Part Exists in BD Extended`
 `🟥 KH-35 Harpoonski | Part Exists in BD Extended`
+`🟥 AIM-92 Stinger | Part is man-portable, exists in Advanced Kerbals
 `🟥 M31 Artillery Missile | Part Exists in KP Armory`
 `🟥 RIM-174 | Remodel in Malfunc `
 `🟥 AGM-119 Penguin | Part Exists in Fox Defence Contracts`
@@ -43,7 +44,6 @@
 `🟥 9M102 Ataka | Western Bias`
 `🟥 9M311 SRSAM | Western Bias`
 `🟥 KH-38 AGM | Western Bias`
-`🟥 AIM-92 Stinger | Part is man-portable, diameter is too small to apply to generic launchers`
 `🟥 ADM-160 MALD | Part is a simple blockout, would require a completely new model to refurbish`
 `🟥 MIM-14 Surface-To-Air Missile | This is a HUGE and unwieldy part that can be replicated with modular missiles`
 
