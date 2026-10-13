@@ -56,8 +56,8 @@
 * ↔️🟧 AIM 174      | Combo
 * ↔️✅ MK29 Launcher | Upgrade to Multi-Missile Launcher
 * 🟫 RAM Launcher | Upgrade to Multi-Missile Launcher
-* ↔️🟨 ~~APAR~~ AN/SPY-1F 
-* 🟨 AN/SPY-1
+* ↔️✅ ~~APAR~~ AN/SPY-1F 
+* ✅ AN/SPY-1
 * ↔️🟧 ~~STIR~~ AN/SPN-46
 * 🟨 Mk77 Fire-Control Radar
 * ↔️🟨 SMART-S
