@@ -92,7 +92,7 @@
 * ↔️✅ AGM-65 | Combo
 * ↔️✅ AGM-65H (AASM Hammer) | Combo
 * ↔️✅ AGM-65ER | Combo
-* ↔️🟨 Myrmidion | AIM-7M Sparrow
+* ↔️✅ Myrmidion | AIM-7M Sparrow
 * ↔️⬛ AGM-86C
 * ▶️✅ Abrams
 * ↔️🟧 Oerlikon
