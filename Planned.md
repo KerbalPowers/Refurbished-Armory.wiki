@@ -66,6 +66,9 @@
 `🟥 VLS Cells | Procedural Parts Exist in BD Extended`
 `🟥 Hull Parts | Don't Like Them`
 
+## Minecraft
+* ✅ Firework
+
 ### The Following Are Supplementary(You install the original mods too)
 ## Kerbalfield
 * ↔️✅ 2S25 Sprut Turret
