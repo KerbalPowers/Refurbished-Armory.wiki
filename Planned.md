@@ -59,7 +59,7 @@
 * ↔️✅ ~~APAR~~ AN/SPY-1F 
 * ✅ AN/SPY-1
 * ↔️🟨 ~~STIR~~ AN/SPN-46
-* 🟨 Mk77 Fire-Control Radar
+* ✅ Mk77 Fire-Control Radar
 * ↔️🟨 SMART-S
 
 `🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory`
