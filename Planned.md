@@ -96,7 +96,7 @@
 * ↔️✅ AGM-65H (AASM Hammer) | Combo
 * ↔️✅ AGM-65ER | Combo
 * ↔️✅ Myrmidion | AIM-7M Sparrow
-* ↔️🟧 Cataphract | MIM-23 Hawk
+* ↔️🟨 Cataphract | MIM-23 Hawk
 * ↔️⬛ AGM-86C
 * ▶️✅ Abrams
 * ↔️🟧 Oerlikon
