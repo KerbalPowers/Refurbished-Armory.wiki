@@ -76,7 +76,7 @@
 * ↔️✅ AB76 Gun
 * ↔️🟧 CB90 Launcher
 * ▶️🟨 AGM-158C Retexture
-* ▶️⬛ ASMP Retexture
+* ▶️✅ ASMP Retexture
 
 ## Modern Naval Weapon Systems
 * ↔️✅ X-51A
