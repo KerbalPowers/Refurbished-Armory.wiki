@@ -61,7 +61,7 @@
 * ✅ AN/SPY-1
 * ↔️✅ ~~STIR~~ AN/SPN-46
 * ✅ Mk77 Fire-Control Radar
-* ↔️🟨 SMART-S
+* ↔️✅ SMART-S
 
 `🟥 Oto Melara 76mm | Part Exists in Kerbal Powers Armory`
 `🟥 VLS Cells | Procedural Parts Exist in BD Extended`
@@ -90,7 +90,7 @@
 * ↔️✅ HARM
 * ↔️✅ AIM120
 * ↔️✅ AIM-54
-* ↔️⬛ AIM-9
+* ↔️🟨 AIM-9
 * ▶️⬜ PAC-3
 * ↔️✅ AGM-114(Slapchop)
 * ↔️✅ AGM-65 | Combo
