@@ -92,6 +92,7 @@
 * ↔️✅ AIM-54
 * ↔️🟨 AIM-9
 * ▶️⬜ PAC-3
+* ▶️✅ RBS-15
 * ↔️✅ AGM-114(Slapchop)
 * ↔️✅ AGM-65 | Combo
 * ↔️✅ AGM-65H (AASM Hammer) | Combo
