@@ -16,7 +16,7 @@
 * ↔️✅ BLU-82 Daisy Cutter
 * ↔️✅ GBU57 MOP
 * ↔️✅ GBU53 Stormbreaker
-* ↔️✅ GBU43 MOAB
+* ✅ GBU43 MOAB
 * ↔️✅ R-3R Flogger
 * ↔️✅ R-77 Missile | Part Exists in SM Missiles but gridfins are cool
 * ↔️✅ 9m96E2 Intercept Missile | Visual Match for R-3R Flogger
